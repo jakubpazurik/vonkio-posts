@@ -1,0 +1,72 @@
+{"week":"2026-W48","dates":"23.–29. 11.","posts":[
+{"kraj":"Bratislavský","sk":"BA","hook":[["7 TIPOV",0],["NA TENTO TÝŽDEŇ",0],["V BRATISLAVE",1]],"count":7,
+"tyzden":[
+{"day":"ŠT 26.11","name":"Nervy","sub":"Majestic Music Club · 20:00","score":65},
+{"day":"PI 27.11","name":"Horkýže Slíže – Čarovné tour","sub":"PEUGEOT aréna · 18:00","score":81},
+{"day":"PI 27.11","name":"ČAD – Nep!čuj a hraj tour","sub":"Randal Club · 19:30","score":60},
+{"day":"PI 27.11","name":"Metrik","sub":"A4 Studio · noc","score":60},
+{"day":"PI 27.11","name":"GET CLOSER w/ Carl, Vacho","sub":"Radost Music Club · 23:00","score":63},
+{"day":"SO 28.11","name":"Splean","sub":"Majestic Music Club · 20:00","score":65},
+{"day":"SO 28.11","name":"NEUZGANG RAVE","sub":"Radost Music Club · 23:00","score":63}],
+"mimo":[],
+"cards":[
+{"genre":"Punk rock","when":"Piatok · 18:00","date":"27.11","title":"Horkýže Slíže","lineup":"**Horkýže Slíže**, hosť **Smola a Hrušky**","venue":"**PEUGEOT aréna**, Bratislava","tickets":"Vstupenky: TicketLIVE","score":81},
+{"genre":"Rock","when":"Štvrtok · 20:00","date":"26.11","title":"Nervy","lineup":"**Nervy**","venue":"**Majestic Music Club**, Bratislava","score":65}],
+"follow":["NEZMEŠKAJ","ĎALŠIU."]},
+{"kraj":"Košický","sk":"KE","hook":[["ŠTVRTOK",0],["V KOŠICIACH:",1],["KABÁT V ARÉNE.",0]],"count":4,
+"tyzden":[
+{"day":"ŠT 26.11","name":"Kabát – Turné 2026","sub":"Steel Aréna · 20:00","score":85},
+{"day":"SO 28.11","name":"Morbidfest","sub":"Collosseum Club · 17:00","score":66},
+{"day":"SO 28.11","name":"Ventolin + FVLCRVM","sub":"Tabačka Kulturfabrik · 20:00","score":72},
+{"day":"SO 28.11","name":"Lukáš Adamec – Daj Daj tour","sub":"Historická radnica · 20:00","score":61}],
+"mimo":[],
+"cards":[
+{"genre":"Rock","when":"Štvrtok · 20:00","date":"26.11","title":"Kabát – Turné 2026","lineup":"**Kabát**","venue":"**Steel Aréna**, Košice","tickets":"Vstupenky: TicketLIVE · od 35 €","score":85},
+{"genre":"Elektronika","when":"Sobota · 20:00","date":"28.11","title":"Ventolin + FVLCRVM","lineup":"**Ventolin**, **FVLCRVM** · Ventofu Tour 2026","venue":"**Tabačka Kulturfabrik**, Košice","tickets":"Vstupenky: Tabačka","score":72}],
+"follow":["BUDÚCI TÝŽDEŇ","ZASE."]},
+{"kraj":"Žilinský","sk":"ZA","hook":[["KAM V",0],["ŽILINE",1],["TENTO TÝŽDEŇ?",0]],"count":3,
+"tyzden":[
+{"day":"SO 28.11","name":"Chrasty & sliny tour","sub":"KC Hoffmann · 19:30","score":65},
+{"day":"SO 28.11","name":"Moja Reč","sub":"Smer Klub 77 · 20:00","score":66}],
+"mimo":[
+{"day":"UT 24.11","name":"Bárdy & Káčer","sub":"Martin · noc","score":61}],
+"cards":[
+{"genre":"Hip-hop","when":"Sobota · 20:00","date":"28.11","title":"Moja Reč","lineup":"**Moja Reč**","venue":"**Smer Klub 77**, Žilina","tickets":"Vstupenky: smer77.sk","score":66},
+{"genre":"Rap","when":"Sobota · 19:30","date":"28.11","title":"Chrasty & sliny tour","lineup":"**Samm734**, **Gosha Grey**","venue":"**KC Hoffmann**, Žilina","tickets":"Vstupné od 10 €","score":65}],
+"follow":["SLEDUJ.","NECH VIEŠ, KAM."]},
+{"kraj":"Banskobystrický","sk":"BB","hook":[["ČO SA DEJE",0],["V BANSKOBYSTRICKOM",1],["KRAJI?",0]],"count":6,
+"tyzden":[
+{"day":"PI 27.11","name":"School Party","sub":"Ministry of Fun · noc","score":66},
+{"day":"PI 27.11","name":"Ben Poole (UK)","sub":"Banská Bystrica · noc","score":61},
+{"day":"NE 29.11","name":"RoLLanďaci3JO – Srdce východu","sub":"Aula SZU · 17:00","score":63},
+{"day":"NE 29.11","name":"Aneta Langerová","sub":"Robotnícky dom · 19:00","score":66}],
+"mimo":[
+{"day":"PI 27.11","name":"Darkside Techno","sub":"Zvolen · Sakura klub · 21:00","score":65},
+{"day":"SO 28.11","name":"Tublatanka","sub":"Sliač · Hotel Kaskady · 20:00","score":66}],
+"cards":[
+{"genre":"Pop","when":"Nedeľa · 19:00","date":"29.11","title":"Aneta Langerová","lineup":"**Aneta Langerová** · Turné Zázračná písně krajina","venue":"**Robotnícky dom**, Banská Bystrica","tickets":"Vstupenky: GoOut","score":66},
+{"genre":"Rock","when":"Sobota · 20:00","date":"28.11","title":"Tublatanka","lineup":"**Tublatanka**","venue":"**Hotel Kaskady**, Sliač","tickets":"Vstupenky: Ticketportal","score":66}],
+"follow":["ULOŽ SI TO.","POŠLI PARTII."]},
+{"kraj":"Trnavský","sk":"TT","hook":[["NA VÍKEND",0],["V TRNAVE",1],["MÁME 3 TIPY.",0]],"count":3,
+"tyzden":[
+{"day":"PI 27.11","name":"Chrasty & sliny tour","sub":"Zelený kríček · 19:30","score":61},
+{"day":"PI 27.11","name":"Hard Rico – Focus Tour","sub":"APE Club · 22:00","score":62},
+{"day":"SO 28.11","name":"30 rokov Hudby z Marsu","sub":"10Bar · 19:00","score":61}],
+"mimo":[],
+"cards":[
+{"genre":"Rap","when":"Piatok · 22:00","date":"27.11","title":"Hard Rico","lineup":"**Hard Rico** · Focus Tour","venue":"**APE Club**, Trnava","score":62},
+{"genre":"Rap","when":"Piatok · 19:30","date":"27.11","title":"Chrasty & sliny tour","lineup":"**Adam the World**, **Samm734**","venue":"**Zelený kríček**, Trnava","score":61}],
+"follow":["NOVÉ TIPY","KAŽDÝ PONDELOK."]},
+{"kraj":"Trenčiansky","sk":"TN","hook":[["KTO TVRDÍ,",0],["ŽE V",0],["TRENČÍNE",1],["SA NIČ",0],["NEDEJE?",0]],"count":5,
+"tyzden":[
+{"day":"PI 27.11","name":"Mňága a Žďorp (CZ)","sub":"Mierové námestie · 19:30","score":73},
+{"day":"SO 28.11","name":"Bez ladu a skladu","sub":"Fiesta most · 17:15","score":67},
+{"day":"SO 28.11","name":"PML 22 – MMA gala","sub":"Zimný štadión P. Demitru · 18:00","score":60},
+{"day":"SO 28.11","name":"Fanfare Ciocărlia (RO)","sub":"Pódium pri ODA · 20:00","score":63}],
+"mimo":[
+{"day":"PI 27.11","name":"Hudba z Marsu – 30 rokov","sub":"Nové Mesto n/V · Blue Note · 20:00","score":64}],
+"cards":[
+{"genre":"Rock","when":"Piatok · 19:30","date":"27.11","title":"Mňága a Žďorp","lineup":"**Mňága a Žďorp** (CZ)","venue":"**Mierové námestie**, Trenčín","score":73},
+{"genre":"Rock","when":"Sobota · 17:15","date":"28.11","title":"Bez ladu a skladu","lineup":"**Bez ladu a skladu**","venue":"**Fiesta most**, Trenčín","score":67}],
+"follow":["NEMÁŠ S KÝM ÍSŤ?","NAPÍŠ NÁM."]}
+]}

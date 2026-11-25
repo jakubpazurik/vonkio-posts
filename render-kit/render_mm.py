@@ -172,7 +172,8 @@ def main(spec_path, out_dir, fmt="jpg"):
     from playwright.sync_api import sync_playwright
     made = []
     with sync_playwright() as pw:
-        br = pw.chromium.launch(args=["--no-sandbox"])
+        exe = next((x for x in ("/usr/bin/google-chrome", "/usr/bin/google-chrome-stable", "/usr/bin/chromium") if os.path.exists(x)), None)
+        br = pw.chromium.launch(executable_path=exe, args=["--no-sandbox"]) if exe else pw.chromium.launch(args=["--no-sandbox"])
         pg = br.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=1)
         for name, body in build(spec):
             pg.set_content(head(A) + body + FOOT, wait_until="load")

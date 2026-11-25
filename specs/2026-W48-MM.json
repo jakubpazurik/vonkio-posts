@@ -1,0 +1,18 @@
+{"week":"2026-W48","dates":"27.–29. 11.","hook":[["VÍKEND",0],["MIMO",0],["MESTA?",1]],
+"cats":[
+{"slug":"Tradicie","tag":"TRADÍCIE & GASTRO","title":"Jarmoky<br><span class=\"gt\">a mladé víno</span>","rows":[
+{"day":"PI","date":"27.11","name":"Ondrejský trh","obec":"Ružomberok","sub":"pred Hotelom Kultúra · 12:00 · Mafia Corner, Los Bombarderos","kraj":"ZA"},
+{"day":"PI–SO","date":"27.–28.11","name":"Trhy pod nasvieteným viaduktom","obec":"Telgárt","sub":"Chmarošský viadukt · 15:00","kraj":"BB"},
+{"day":"SO","date":"28.11","name":"Ochutnávka mladých vín","obec":"Dudince","sub":"Hotel Minerál · 17:00","kraj":"BB"},
+{"day":"SO","date":"28.11","name":"Ompitálsky jarmok","obec":"Doľany","sub":"Dom kultúry · 13:00","kraj":"BA"}]},
+{"slug":"Kulturaky","tag":"KULTURÁKY","title":"Oldies<br><span class=\"gt\">a zábavy</span>","rows":[
+{"day":"PI","date":"27.11","name":"Katarínska oldies party","obec":"Kanianka","sub":"Moment Club · DJ Kučo · 3 €","kraj":"TN"},
+{"day":"PI","date":"27.11","name":"Katarínska zábava","obec":"Matejovce nad Hornádom","sub":"Kultúrny dom · 20:30","kraj":"KE"},
+{"day":"SO","date":"28.11","name":"Disco & Oldies na zámku","obec":"Pezinok","sub":"Zámok Pezinok · 19:00","kraj":"BA"},
+{"day":"SO","date":"28.11","name":"90's Oldies párty","obec":"Kysucký Lieskovec","sub":"Kultúrny dom · 21:00","kraj":"ZA"}]},
+{"slug":"Koncerty","tag":"KONCERTY MIMO MESTA","title":"Koncert<br><span class=\"gt\">za rohom</span>","rows":[
+{"day":"SO","date":"28.11","name":"November Punk Night","obec":"Žiar nad Hronom","sub":"Pohronské osvetové stredisko · 17:30","kraj":"BB"},
+{"day":"SO","date":"28.11","name":"Pravda","obec":"Skalica","sub":"Dom kultúry · 18:00","kraj":"TT"},
+{"day":"SO","date":"28.11","name":"Bad Karma Boy","obec":"Modra","sub":"Klub Za Oponou · Liminal Tour · 19:30","kraj":"BA"},
+{"day":"NE","date":"29.11","name":"Kabát – Turné 2026","obec":"Poprad","sub":"Zimný štadión · 20:00","kraj":"PO"}]}],
+"follow":["MÁTE AKCIU","V OBCI?"],"follow_note":"Pošli nám tip do DM – zaradíme ju do ďalšieho týždňa."}

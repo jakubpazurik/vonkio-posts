@@ -218,7 +218,8 @@ def main(spec_path, out_dir):
     made = []
     posts = sorted(spec["posts"], key=lambda q: ORDER.index(q["kraj"]))
     with sync_playwright() as pw:
-        br = pw.chromium.launch()
+        exe = next((x for x in ("/usr/bin/google-chrome", "/usr/bin/google-chrome-stable", "/usr/bin/chromium") if os.path.exists(x)), None)
+        br = pw.chromium.launch(executable_path=exe, args=["--no-sandbox"]) if exe else pw.chromium.launch(args=["--no-sandbox"])
         pg = br.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=1)
         for post in posts:
             p, slides = build_slides(post, week_dates)
