@@ -1,0 +1,59 @@
+# VONKIO – automatický render grafiky postov.
+# Pondelkový beh nahrá iba spec (specs/RRRR-Www.json a specs/RRRR-Www-MM.json).
+# Tento workflow z neho vyrenderuje JPEG slidy do posts/RRRR-Www/<SK>/ a commitne ich.
+name: Render postov
+on:
+  push:
+    branches: [main]
+    paths: ["specs/*.json"]
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: "Cesta k specu (napr. specs/2026-W50.json); prázdne = všetky specy bez grafiky"
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: render
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Nástroje
+        run: |
+          pip install --quiet playwright pillow
+          ls -l /usr/bin/google-chrome* || python -m playwright install --with-deps chromium
+      - name: Ktoré specy
+        id: which
+        run: |
+          if [ -n "${{ github.event.inputs.spec }}" ]; then
+            echo "${{ github.event.inputs.spec }}" > /tmp/specs.txt
+          elif [ "${{ github.event_name }}" = "push" ]; then
+            git diff --name-only HEAD~1 HEAD -- 'specs/*.json' > /tmp/specs.txt || ls specs/*.json > /tmp/specs.txt
+          else
+            for s in specs/*.json; do w=$(python -c "import json,sys;print(json.load(open('$s'))['week'])"); case "$s" in *-MM.json) d=posts/$w/MM;; *) d=posts/$w;; esac; [ -d "$d" ] || echo "$s"; done > /tmp/specs.txt
+          fi
+          cat /tmp/specs.txt
+      - name: Render
+        run: |
+          set -e
+          specs=$(cat /tmp/specs.txt)
+          [ -n "$specs" ] && python render-kit/render_specs.py $specs
+          find posts -newer /tmp/specs.txt -name '*.jpg' | sort
+      - name: Commit
+        run: |
+          git config user.name "VONKIO bot"
+          git config user.email "vonkioevents@gmail.com"
+          git add posts
+          if git diff --cached --quiet; then echo "nič nové"; exit 0; fi
+          git commit -m "render: grafika zo specov ($(paste -sd' ' /tmp/specs.txt))"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin main && exit 0; sleep 5; done
+          exit 1
