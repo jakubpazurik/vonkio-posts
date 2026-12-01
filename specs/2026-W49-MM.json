@@ -1,0 +1,22 @@
+{
+ "week": "2026-W49",
+ "dates": "4.–6. 12.",
+ "hook": [["NAJLEPŠÍ", 0], ["VÍKEND", 0], ["NEMUSÍ BYŤ", 0], ["V MESTE.", 1]],
+ "cats": [
+  {"slug": "Tradicie", "tag": "TRADÍCIE & GASTRO", "title": "Mikulášske<br><span class=\"gt\">jarmoky</span>", "rows": [
+    {"day": "PI–SO", "date": "4.–5.12", "name": "Humenské vianočné trhy", "obec": "Humenné", "sub": "Námestie slobody · XXIX. ročník", "kraj": "PO"},
+    {"day": "PI", "date": "4.12", "name": "Mikulášske trhy", "obec": "Ilava", "sub": "Mierové námestie · program od 15:00", "kraj": "TN"},
+    {"day": "SO", "date": "5.12", "name": "Jarmok ľudových remesiel", "obec": "Sučany", "sub": "Námestie SNP · 31. ročník", "kraj": "ZA"},
+    {"day": "SO", "date": "5.12", "name": "Zabíjačkové špeciality", "obec": "Baďan", "sub": "12:00 · súťaž klobás a ochutnávka", "kraj": "BB"}]},
+  {"slug": "Kulturaky", "tag": "KULTURÁKY", "title": "Oldies<br><span class=\"gt\">na Mikuláša</span>", "rows": [
+    {"day": "SO", "date": "5.12", "name": "Mikulášska oldies párty", "obec": "Liptovský Mikuláš", "sub": "Krčma Váh · 20:00", "kraj": "ZA"},
+    {"day": "SO", "date": "5.12", "name": "Xmas Oldies Party", "obec": "Rimavská Sobota", "sub": "Dom kultúry · 19:00", "kraj": "BB"}]},
+  {"slug": "Koncerty", "tag": "KONCERTY MIMO MESTA", "title": "Koncert<br><span class=\"gt\">za rohom</span>", "rows": [
+    {"day": "PI", "date": "4.12", "name": "Zoči Voči + Cherry Street", "obec": "Vrútky", "sub": "Rock Club Mlyn", "kraj": "ZA"},
+    {"day": "PI", "date": "4.12", "name": "Dark Punk Santa", "obec": "Spišská Nová Ves", "sub": "Chyža CNK · 18:30", "kraj": "KE"},
+    {"day": "SO", "date": "5.12", "name": "The Youniverse – Chrome Tour", "obec": "Rožňava", "sub": "blues-rock z Prešova", "kraj": "KE"},
+    {"day": "SO", "date": "5.12", "name": "Grunge Night: The Beat This a Verner", "obec": "Komárno", "sub": "RÉV – Magyar Kultúra Háza · 20:00", "kraj": "NR"}]}
+ ],
+ "follow": ["MÁTE AKCIU", "V OBCI?"],
+ "follow_note": "Pošli nám tip do DM – zaradíme ju do ďalšieho týždňa."
+}

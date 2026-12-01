@@ -1,0 +1,527 @@
+{
+ "week": "2026-W49",
+ "dates": "30. 11.–6. 12.",
+ "posts": [
+  {
+   "kraj": "Bratislavský",
+   "sk": "BA",
+   "hook": [
+    [
+     "KAM V",
+     0
+    ],
+    [
+     "BRATISLAVE",
+     1
+    ],
+    [
+     "TENTO TÝŽDEŇ?",
+     0
+    ]
+   ],
+   "count": 7,
+   "tyzden": [
+    {
+     "day": "ST 2.12",
+     "name": "Denis Bango hrá Fvck_Kvlt",
+     "sub": "Stará tržnica · 20:00",
+     "score": 64
+    },
+    {
+     "day": "PI 4.12",
+     "name": "Bad Karma Boy – krst albumu Liminal",
+     "sub": "Nová Tržnica · 19:30",
+     "score": 65
+    },
+    {
+     "day": "PI 4.12",
+     "name": "Adonxs",
+     "sub": "Klub Za zrkadlom · 20:00",
+     "score": 67
+    },
+    {
+     "day": "PI 4.12",
+     "name": "C:rcle & Friends",
+     "sub": "Aldea Club · 22:00",
+     "score": 63
+    },
+    {
+     "day": "SO 5.12",
+     "name": "Subdeck 3rd Anniversary",
+     "sub": "Subdeck · 12:00",
+     "score": 77
+    },
+    {
+     "day": "SO 5.12",
+     "name": "Richard Autner & Band",
+     "sub": "Majestic Music Club · 20:00",
+     "score": 66
+    },
+    {
+     "day": "NE 6.12",
+     "name": "Baby Lasagna",
+     "sub": "Majestic Music Club · 20:00",
+     "score": 75
+    }
+   ],
+   "mimo": [],
+   "cards": [
+    {
+     "genre": "Techno / electro",
+     "when": "Sobota · 12:00",
+     "date": "5.12",
+     "title": "Subdeck 3rd Anniversary",
+     "lineup": "**Helena Hauff**, **Dojazdy v Kysaku b2b BBK**, **MIKLEI** a ďalší",
+     "venue": "**Subdeck**, Bratislava",
+     "tickets": "Vstupenky: Resident Advisor · od 10 €",
+     "score": 77
+    },
+    {
+     "genre": "Rock / pop",
+     "when": "Nedeľa · 20:00",
+     "date": "6.12",
+     "title": "Baby Lasagna",
+     "lineup": "**Baby Lasagna**",
+     "venue": "**Majestic Music Club**, Bratislava",
+     "tickets": "Vstupenky: TicketLIVE · od 30 €",
+     "score": 75
+    }
+   ],
+   "follow": [
+    "BUDÚCI TÝŽDEŇ",
+    "ZASE."
+   ]
+  },
+  {
+   "kraj": "Košický",
+   "sk": "KE",
+   "hook": [
+    [
+     "KOŠICE",
+     1
+    ],
+    [
+     "TENTO TÝŽDEŇ:",
+     0
+    ],
+    [
+     "METAL, POP",
+     0
+    ],
+    [
+     "AJ RAP.",
+     0
+    ]
+   ],
+   "count": 5,
+   "tyzden": [
+    {
+     "day": "ST 2.12",
+     "name": "Nile – Underworld Europe Tour",
+     "sub": "Collosseum Club · 18:00",
+     "score": 70
+    },
+    {
+     "day": "PI 4.12",
+     "name": "IMT Smile & Puľs",
+     "sub": "Steel Aréna · 19:00",
+     "score": 77
+    },
+    {
+     "day": "SO 5.12",
+     "name": "Vision Days + Volant",
+     "sub": "Collosseum Club · 18:00",
+     "score": 64
+    },
+    {
+     "day": "SO 5.12",
+     "name": "Billy Barman & Dievčatá zo SĽUK-u",
+     "sub": "Kunsthalle · 20:00",
+     "score": 68
+    },
+    {
+     "day": "SO 5.12",
+     "name": "Luca Brassi10x – Bra$$islava Tour",
+     "sub": "Yama Club · 21:00",
+     "score": 69
+    }
+   ],
+   "mimo": [],
+   "cards": [
+    {
+     "genre": "Pop / rock",
+     "when": "Piatok · 19:00",
+     "date": "4.12",
+     "title": "IMT Smile & Puľs",
+     "lineup": "**IMT Smile**, **Puľs** · vianočný koncert",
+     "venue": "**Steel Aréna**, Košice",
+     "tickets": "Vstupenky: TicketLIVE · od 35 €",
+     "score": 77
+    },
+    {
+     "genre": "Death metal",
+     "when": "Streda · 18:00",
+     "date": "2.12",
+     "title": "Nile",
+     "lineup": "**Nile**, **Redsphere**, **Intrepid**, **Orecus**",
+     "venue": "**Collosseum Club**, Košice",
+     "tickets": "Vstupenky: TicketLIVE · od 30 €",
+     "score": 70
+    }
+   ],
+   "follow": [
+    "SLEDUJ.",
+    "NECH VIEŠ, KAM."
+   ]
+  },
+  {
+   "kraj": "Žilinský",
+   "sk": "ZA",
+   "hook": [
+    [
+     "4 TIPY",
+     0
+    ],
+    [
+     "NA TENTO TÝŽDEŇ",
+     0
+    ],
+    [
+     "V ŽILINE",
+     1
+    ]
+   ],
+   "count": 4,
+   "tyzden": [
+    {
+     "day": "ST 2.12",
+     "name": "Jana Kirschner – skoro Vianočná",
+     "sub": "Nová synagóga · 19:00",
+     "score": 70
+    },
+    {
+     "day": "PI 4.12",
+     "name": "DJs Fricko Brothers – afro house párty",
+     "sub": "Mariánske námestie · 19:00",
+     "score": 62
+    },
+    {
+     "day": "PI 4.12",
+     "name": "Vision Days | Driák",
+     "sub": "Smer Klub 77 · 20:00",
+     "score": 62
+    },
+    {
+     "day": "SO 5.12",
+     "name": "Tomáš Klus – Vánoce 365 dní v roce",
+     "sub": "Dom odborov · 19:00",
+     "score": 70
+    }
+   ],
+   "mimo": [],
+   "cards": [
+    {
+     "genre": "Pop / alternatíva",
+     "when": "Streda · 19:00",
+     "date": "2.12",
+     "title": "Jana Kirschner",
+     "lineup": "**Jana Kirschner** · skoro Vianočná",
+     "venue": "**Nová synagóga**, Žilina",
+     "score": 70
+    },
+    {
+     "genre": "Pop / folk",
+     "when": "Sobota · 19:00",
+     "date": "5.12",
+     "title": "Tomáš Klus",
+     "lineup": "**Tomáš Klus** · Vánoce 365 dní v roce",
+     "venue": "**Dom odborov**, Žilina",
+     "tickets": "Vstupenky: Ticketportal",
+     "score": 70
+    }
+   ],
+   "follow": [
+    "ULOŽ SI TO.",
+    "POŠLI PARTII."
+   ]
+  },
+  {
+   "kraj": "Nitriansky",
+   "sk": "NR",
+   "hook": [
+    [
+     "ČO SA DEJE",
+     0
+    ],
+    [
+     "V NITRIANSKOM",
+     1
+    ],
+    [
+     "KRAJI?",
+     0
+    ]
+   ],
+   "count": 3,
+   "tyzden": [
+    {
+     "day": "SO 5.12",
+     "name": "30 rokov Hudby z Marsu",
+     "sub": "Music a Cafe · 20:00",
+     "score": 65
+    },
+    {
+     "day": "SO 5.12",
+     "name": "Lyfeparty: Grand Theft Lyfe",
+     "sub": "Luna Club · 22:00",
+     "score": 62
+    }
+   ],
+   "mimo": [
+    {
+     "day": "PI 4.12",
+     "name": "Hudba z Marsu – Voyager 1 Tour",
+     "sub": "Nové Zámky · HOLLYWOOD · 21:30",
+     "score": 60
+    }
+   ],
+   "cards": [
+    {
+     "genre": "Alternatívny rock",
+     "when": "Sobota · 20:00",
+     "date": "5.12",
+     "title": "30 rokov Hudby z Marsu",
+     "lineup": "**Hudba z Marsu**",
+     "venue": "**Music a Cafe**, Nitra",
+     "tickets": "Vstupenky: acafe.sk · od 12 €",
+     "score": 65
+    },
+    {
+     "genre": "Párty",
+     "when": "Sobota · 22:00",
+     "date": "5.12",
+     "title": "Lyfeparty: Grand Theft Lyfe",
+     "venue": "**Luna Club**, Nitra",
+     "score": 62
+    }
+   ],
+   "follow": [
+    "NOVÉ TIPY",
+    "KAŽDÝ PONDELOK."
+   ]
+  },
+  {
+   "kraj": "Banskobystrický",
+   "sk": "BB",
+   "hook": [
+    [
+     "PIATOK V",
+     0
+    ],
+    [
+     "BANSKEJ BYSTRICI:",
+     1
+    ],
+    [
+     "SEPAR A RAPHAEL.",
+     0
+    ]
+   ],
+   "count": 4,
+   "tyzden": [
+    {
+     "day": "PI 4.12",
+     "name": "Separ & Raphael – Monarchia tour",
+     "sub": "Ministry of Fun · 20:00",
+     "score": 74
+    },
+    {
+     "day": "SO 5.12",
+     "name": "Moja Reč – 20 rokov Dobrí chlapci",
+     "sub": "Záhrada – CNK · 20:00",
+     "score": 66
+    }
+   ],
+   "mimo": [
+    {
+     "day": "PI 4.12",
+     "name": "Stratený čas tour: Besna, Wolnera",
+     "sub": "Zvolen · BarBar Podzemie · 20:00",
+     "score": 63
+    },
+    {
+     "day": "SO 5.12",
+     "name": "MalaLata + Millenium After Party",
+     "sub": "Zvolen · Sakura Klub · 21:00",
+     "score": 61
+    }
+   ],
+   "cards": [
+    {
+     "genre": "Rap",
+     "when": "Piatok · 20:00",
+     "date": "4.12",
+     "title": "Separ & Raphael",
+     "lineup": "**Separ**, **Raphael** · Monarchia tour",
+     "venue": "**Ministry of Fun**, Banská Bystrica",
+     "tickets": "Vstupenky: Ticketportal · od 25 €",
+     "score": 74
+    },
+    {
+     "genre": "Hip-hop",
+     "when": "Sobota · 20:00",
+     "date": "5.12",
+     "title": "Moja Reč",
+     "lineup": "**Supa**, **Delik**, **Jozef Engerer** · 20 rokov Dobrí chlapci",
+     "venue": "**Záhrada – CNK**, Banská Bystrica",
+     "score": 66
+    }
+   ],
+   "follow": [
+    "NEMÁŠ S KÝM ÍSŤ?",
+    "NAPÍŠ NÁM."
+   ]
+  },
+  {
+   "kraj": "Trnavský",
+   "sk": "TT",
+   "hook": [
+    [
+     "KTO TVRDÍ,",
+     0
+    ],
+    [
+     "ŽE V",
+     0
+    ],
+    [
+     "TRNAVE",
+     1
+    ],
+    [
+     "SA NIČ",
+     0
+    ],
+    [
+     "NEDEJE?",
+     0
+    ]
+   ],
+   "count": 3,
+   "tyzden": [
+    {
+     "day": "PI 4.12",
+     "name": "Berlin Manson",
+     "sub": "Malý Berlín · 20:00",
+     "score": 64
+    },
+    {
+     "day": "PI 4.12",
+     "name": "Mikuláš / Xperience Parties",
+     "sub": "APE Club · 21:00",
+     "score": 61
+    }
+   ],
+   "mimo": [
+    {
+     "day": "SO 5.12",
+     "name": "Besna + Wolnera + Brizolit",
+     "sub": "Skalica · O~art centrum · 19:00",
+     "score": 63
+    }
+   ],
+   "cards": [
+    {
+     "genre": "Alternatíva / pop",
+     "when": "Piatok · 20:00",
+     "date": "4.12",
+     "title": "Berlin Manson",
+     "lineup": "**Berlin Manson**",
+     "venue": "**Malý Berlín**, Trnava",
+     "tickets": "Vstupenky: GoOut",
+     "score": 64
+    },
+    {
+     "genre": "Metal",
+     "when": "Sobota · 19:00",
+     "date": "5.12",
+     "title": "Besna + Wolnera + Brizolit",
+     "lineup": "**Besna**, **Wolnera**, **Brizolit** · Stratený čas tour",
+     "venue": "**O~art centrum**, Skalica",
+     "score": 63
+    }
+   ],
+   "follow": [
+    "NEZMEŠKAJ",
+    "ĎALŠIU."
+   ]
+  },
+  {
+   "kraj": "Prešovský",
+   "sk": "PO",
+   "hook": [
+    [
+     "NA VÍKEND",
+     0
+    ],
+    [
+     "V PREŠOVSKOM KRAJI",
+     1
+    ],
+    [
+     "MÁME 3 TIPY.",
+     0
+    ]
+   ],
+   "count": 3,
+   "tyzden": [
+    {
+     "day": "PI 4.12",
+     "name": "The Youniverse – Chrome Tour",
+     "sub": "Christiania · 20:00",
+     "score": 67
+    },
+    {
+     "day": "SO 5.12",
+     "name": "Filip Jančík – Dokonalé Vianoce",
+     "sub": "PKO Čierny Orol · 17:00",
+     "score": 61
+    }
+   ],
+   "mimo": [
+    {
+     "day": "PI 4.12",
+     "name": "Bra$$islava Tour: Luca Brassi10x",
+     "sub": "Poprad · Rock Fabric · 21:00",
+     "score": 72
+    }
+   ],
+   "cards": [
+    {
+     "genre": "Rap",
+     "when": "Piatok · 21:00",
+     "date": "4.12",
+     "title": "Bra$$islava Tour",
+     "lineup": "**Luca Brassi10x**, **Šmolki13k**, **Mjay** + special guest",
+     "venue": "**Rock Fabric**, Poprad",
+     "tickets": "Vstupenky: GoOut · od 10 €",
+     "score": 72
+    },
+    {
+     "genre": "Blues-rock",
+     "when": "Piatok · 20:00",
+     "date": "4.12",
+     "title": "The Youniverse",
+     "lineup": "**The Youniverse** · Chrome Tour",
+     "venue": "**Christiania**, Prešov",
+     "tickets": "Vstupenky: TicketLIVE · od 7 €",
+     "score": 67
+    }
+   ],
+   "follow": [
+    "VIDÍME SA",
+    "VONKU."
+   ]
+  }
+ ]
+}
