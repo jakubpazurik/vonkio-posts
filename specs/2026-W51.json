@@ -1,0 +1,652 @@
+{
+ "week": "2026-W51",
+ "dates": "14.–20. 12.",
+ "posts": [
+  {
+   "kraj": "Bratislavský",
+   "sk": "BA",
+   "hook": [
+    [
+     "NA VÍKEND",
+     0
+    ],
+    [
+     "V BRATISLAVE",
+     1
+    ],
+    [
+     "MÁME 6 TIPOV.",
+     0
+    ]
+   ],
+   "count": 6,
+   "tyzden": [
+    {
+     "day": "UT 15.12",
+     "name": "Back to 2010s",
+     "sub": "UniK Mlyny · 22:00",
+     "score": 60
+    },
+    {
+     "day": "PI 18.12",
+     "name": "Disconnect",
+     "sub": "Aldea Club · 22:00",
+     "score": 60
+    },
+    {
+     "day": "PI 18.12",
+     "name": "SOLARDEATH",
+     "sub": "Radosť · 23:00",
+     "score": 60
+    },
+    {
+     "day": "SO 19.12",
+     "name": "Separ & Raphael – Monarchia tour",
+     "sub": "Refinery Gallery · 20:00",
+     "score": 84
+    },
+    {
+     "day": "SO 19.12",
+     "name": "Rytmus 50 – oslava narodenín",
+     "sub": "TIPOS Aréna · 20:00",
+     "score": 90
+    },
+    {
+     "day": "SO 19.12",
+     "name": "XIII. století",
+     "sub": "Majestic Music Club · 20:00",
+     "score": 67
+    }
+   ],
+   "mimo": [],
+   "cards": [
+    {
+     "genre": "Rap",
+     "when": "Sobota · 20:00",
+     "date": "19.12",
+     "title": "Rytmus 50",
+     "lineup": "**Rytmus** a hostia – oslava 50. narodenín",
+     "venue": "**TIPOS Aréna**, Bratislava",
+     "tickets": "Vstupenky: Ticketportal",
+     "score": 90
+    },
+    {
+     "genre": "Rap",
+     "when": "Sobota · 20:00",
+     "date": "19.12",
+     "title": "Separ & Raphael",
+     "lineup": "**Separ**, **Raphael** – Monarchia tour",
+     "venue": "**Refinery Gallery**, Bratislava",
+     "tickets": "Vstupenky: Ticketportal",
+     "score": 84
+    }
+   ],
+   "follow": [
+    "BUDÚCI TÝŽDEŇ",
+    "ZASE."
+   ]
+  },
+  {
+   "kraj": "Košický",
+   "sk": "KE",
+   "hook": [
+    [
+     "KAM V",
+     0
+    ],
+    [
+     "KOŠICIACH",
+     1
+    ],
+    [
+     "TENTO TÝŽDEŇ?",
+     0
+    ]
+   ],
+   "count": 6,
+   "tyzden": [
+    {
+     "day": "UT 15.12",
+     "name": "Adam Ďurica – akustické turné",
+     "sub": "Spoločenský pavilón · 19:00",
+     "score": 65
+    },
+    {
+     "day": "ŠT 17.12",
+     "name": "Meowlau + Edúv Syn",
+     "sub": "Tabačka Kulturfabrik · 19:00",
+     "score": 65
+    },
+    {
+     "day": "PI 18.12",
+     "name": "Tvoja 90's SHOW",
+     "sub": "Steel Aréna · 18:00",
+     "score": 83
+    },
+    {
+     "day": "SO 19.12",
+     "name": "Porsche Boy & WEN",
+     "sub": "Tabačka Kulturfabrik · 20:00",
+     "score": 75
+    },
+    {
+     "day": "SO 19.12",
+     "name": "REDROOM IS BACK!",
+     "sub": "Aula Košice · 20:00",
+     "score": 69
+    }
+   ],
+   "mimo": [
+    {
+     "day": "SO 19.12",
+     "name": "Richard Autner & Band",
+     "sub": "Rožňava · Mestské divadlo Actores · 19:00",
+     "score": 62
+    }
+   ],
+   "cards": [
+    {
+     "genre": "Retro show",
+     "when": "Piatok · 18:00",
+     "date": "18.12",
+     "title": "Tvoja 90's SHOW",
+     "venue": "**Steel Aréna**, Košice",
+     "tickets": "Vstupenky: Superticket",
+     "score": 83
+    },
+    {
+     "genre": "Rap",
+     "when": "Sobota · 20:00",
+     "date": "19.12",
+     "title": "Porsche Boy & WEN",
+     "lineup": "**Porsche Boy**, **WEN** – East Side Sound Anniversary",
+     "venue": "**Tabačka Kulturfabrik**, Košice",
+     "tickets": "Vstupenky: GoOut",
+     "score": 75
+    }
+   ],
+   "follow": [
+    "ULOŽ SI TO.",
+    "POŠLI PARTII."
+   ]
+  },
+  {
+   "kraj": "Žilinský",
+   "sk": "ZA",
+   "hook": [
+    [
+     "ČO SA DEJE",
+     0
+    ],
+    [
+     "V ŽILINSKOM",
+     1
+    ],
+    [
+     "KRAJI?",
+     0
+    ]
+   ],
+   "count": 5,
+   "tyzden": [
+    {
+     "day": "UT 15.12",
+     "name": "Queenshow",
+     "sub": "Dom odborov · 19:00",
+     "score": 61
+    },
+    {
+     "day": "ŠT 17.12",
+     "name": "Simona – Tichá noc (stand-up)",
+     "sub": "Športové centrum UNIZA · 20:00",
+     "score": 65
+    },
+    {
+     "day": "PI 18.12",
+     "name": "Hudba z Marsu – 30 rokov",
+     "sub": "KC Hoffmann · 20:00",
+     "score": 67
+    },
+    {
+     "day": "SO 19.12",
+     "name": "enjoyDNB: Circadian (UK)",
+     "sub": "Enjoy Club · noc",
+     "score": 74
+    },
+    {
+     "day": "SO 19.12",
+     "name": "Hoten Toten – Záverečná 26",
+     "sub": "Smer Klub 77 · 20:00",
+     "score": 72
+    }
+   ],
+   "mimo": [],
+   "cards": [
+    {
+     "genre": "Drum and bass",
+     "when": "Sobota · noc",
+     "date": "19.12",
+     "title": "enjoyDNB: Circadian",
+     "lineup": "**Circadian** (UK)",
+     "venue": "**Enjoy Club**, Žilina",
+     "score": 74
+    },
+    {
+     "genre": "Rock",
+     "when": "Sobota · 20:00",
+     "date": "19.12",
+     "title": "Hoten Toten – Záverečná 26",
+     "lineup": "**Hoten Toten**, hosť **JB – Kings of Dirty Rock'n'Roll**",
+     "venue": "**Smer Klub 77**, Žilina",
+     "tickets": "Vstupenky: Smer Klub 77",
+     "score": 72
+    }
+   ],
+   "follow": [
+    "NOVÉ TIPY",
+    "KAŽDÝ PONDELOK."
+   ]
+  },
+  {
+   "kraj": "Nitriansky",
+   "sk": "NR",
+   "hook": [
+    [
+     "6 TIPOV",
+     0
+    ],
+    [
+     "NA TENTO TÝŽDEŇ",
+     0
+    ],
+    [
+     "V NITRIANSKOM KRAJI",
+     1
+    ]
+   ],
+   "count": 6,
+   "tyzden": [
+    {
+     "day": "PI 18.12",
+     "name": "Divoká jazda bezhanby – live podcast",
+     "sub": "Meraki · 18:00",
+     "score": 61
+    },
+    {
+     "day": "PI 18.12",
+     "name": "Smola a Hrušky",
+     "sub": "Music a Cafe · 20:00",
+     "score": 61
+    },
+    {
+     "day": "NE 20.12",
+     "name": "Richard Müller – Vianoce '26",
+     "sub": "Divadlo A. Bagara · 18:00",
+     "score": 72
+    }
+   ],
+   "mimo": [
+    {
+     "day": "PI 18.12",
+     "name": "Šmolki – vianočný koncert",
+     "sub": "Levice · Miami Event Club · 21:00",
+     "score": 61
+    },
+    {
+     "day": "SO 19.12",
+     "name": "Richard Müller – Vianoce '26",
+     "sub": "Topoľčany · Dom kultúry · 18:00",
+     "score": 70
+    },
+    {
+     "day": "SO 19.12",
+     "name": "Martin Maňák",
+     "sub": "Topoľčany · Nám. M. R. Štefánika · 20:00",
+     "score": 63
+    }
+   ],
+   "cards": [
+    {
+     "genre": "Pop rock",
+     "when": "Nedeľa · 18:00",
+     "date": "20.12",
+     "title": "Richard Müller – Vianoce '26",
+     "lineup": "**Richard Müller** s kapelou",
+     "venue": "**Divadlo Andreja Bagara**, Nitra",
+     "score": 72
+    },
+    {
+     "genre": "Pop rock",
+     "when": "Sobota · 18:00",
+     "date": "19.12",
+     "title": "Richard Müller – Topoľčany",
+     "lineup": "**Richard Müller** s kapelou",
+     "venue": "**Dom kultúry**, Topoľčany",
+     "score": 70
+    }
+   ],
+   "follow": [
+    "NEMÁŠ S KÝM ÍSŤ?",
+    "NAPÍŠ NÁM."
+   ]
+  },
+  {
+   "kraj": "Banskobystrický",
+   "sk": "BB",
+   "hook": [
+    [
+     "KTO TVRDÍ,",
+     0
+    ],
+    [
+     "ŽE V",
+     0
+    ],
+    [
+     "BANSKEJ BYSTRICI",
+     1
+    ],
+    [
+     "SA NIČ",
+     0
+    ],
+    [
+     "NEDEJE?",
+     0
+    ]
+   ],
+   "count": 4,
+   "tyzden": [
+    {
+     "day": "PI 18.12",
+     "name": "Kruelty",
+     "sub": "Ministry of Fun · noc",
+     "score": 72
+    },
+    {
+     "day": "SO 19.12",
+     "name": "Jozef Holly – Piano show",
+     "sub": "Aula SZU · 18:00",
+     "score": 60
+    },
+    {
+     "day": "SO 19.12",
+     "name": "Vianočná video oldies",
+     "sub": "Ministry of Fun · 21:00",
+     "score": 63
+    }
+   ],
+   "mimo": [
+    {
+     "day": "PI 18.12",
+     "name": "Luca Brassi10x",
+     "sub": "Lučenec · Mestská tržnica · 21:00",
+     "score": 75
+    }
+   ],
+   "cards": [
+    {
+     "genre": "Rap",
+     "when": "Piatok · 21:00",
+     "date": "18.12",
+     "title": "Luca Brassi10x v Lučenci",
+     "lineup": "**Luca Brassi10x**",
+     "venue": "**Mestská tržnica**, Lučenec",
+     "score": 75
+    },
+    {
+     "genre": "Metal",
+     "when": "Piatok · noc",
+     "date": "18.12",
+     "title": "Kruelty",
+     "lineup": "**Kruelty**",
+     "venue": "**Ministry of Fun**, Banská Bystrica",
+     "tickets": "Vstupenky: Ministry of Fun",
+     "score": 72
+    }
+   ],
+   "follow": [
+    "NEZMEŠKAJ",
+    "ĎALŠIU."
+   ]
+  },
+  {
+   "kraj": "Trnavský",
+   "sk": "TT",
+   "hook": [
+    [
+     "ŠTVRTOK V",
+     0
+    ],
+    [
+     "PIEŠŤANOCH:",
+     1
+    ],
+    [
+     "JANA KIRSCHNER",
+     0
+    ],
+    [
+     "V ELEKTRÁRNI.",
+     0
+    ]
+   ],
+   "count": 4,
+   "tyzden": [
+    {
+     "day": "ŠT 17.12",
+     "name": "Smola a hrušky",
+     "sub": "Kino Hviezda · 19:00",
+     "score": 61
+    },
+    {
+     "day": "PI 18.12",
+     "name": "Porsche Boy & Wen",
+     "sub": "APE Club · 19:00",
+     "score": 71
+    },
+    {
+     "day": "NE 20.12",
+     "name": "MASLO",
+     "sub": "Trojičné námestie · 16:00",
+     "score": 60
+    }
+   ],
+   "mimo": [
+    {
+     "day": "ŠT 17.12",
+     "name": "Jana Kirschner – vianočný koncert",
+     "sub": "Piešťany · Elektrárňa · 19:00",
+     "score": 72
+    }
+   ],
+   "cards": [
+    {
+     "genre": "Pop",
+     "when": "Štvrtok · 19:00",
+     "date": "17.12",
+     "title": "Jana Kirschner",
+     "lineup": "**Jana Kirschner** – vianočný koncert",
+     "venue": "**Elektrárňa**, Piešťany",
+     "score": 72
+    },
+    {
+     "genre": "Rap",
+     "when": "Piatok · 19:00",
+     "date": "18.12",
+     "title": "Porsche Boy & Wen",
+     "lineup": "**Porsche Boy**, **Wen**",
+     "venue": "**APE Club**, Trnava",
+     "score": 71
+    }
+   ],
+   "follow": [
+    "SLEDUJ.",
+    "NECH VIEŠ, KAM."
+   ]
+  },
+  {
+   "kraj": "Prešovský",
+   "sk": "PO",
+   "hook": [
+    [
+     "PREŠOV",
+     1
+    ],
+    [
+     "TENTO TÝŽDEŇ:",
+     0
+    ],
+    [
+     "PÁRTY, STAND-UP",
+     0
+    ],
+    [
+     "AJ KONCERTY.",
+     0
+    ]
+   ],
+   "count": 5,
+   "tyzden": [
+    {
+     "day": "PI 18.12",
+     "name": "Encore B-Day – 10 rokov klubu",
+     "sub": "ENCORE the club · 22:00",
+     "score": 69
+    },
+    {
+     "day": "SO 19.12",
+     "name": "Vianoce s Kollárovcami",
+     "sub": "Kino Scala · 14:00",
+     "score": 62
+    },
+    {
+     "day": "NE 20.12",
+     "name": "Simona – Tichá noc (stand-up)",
+     "sub": "Kino Scala · 20:00",
+     "score": 65
+    }
+   ],
+   "mimo": [
+    {
+     "day": "PI 18.12",
+     "name": "Samo Tomeček & Milujem Slovensko",
+     "sub": "Poprad · Aréna Poprad · noc",
+     "score": 64
+    },
+    {
+     "day": "SO 19.12",
+     "name": "SIMA",
+     "sub": "Humenné · Arena Event Space · 20:00",
+     "score": 68
+    }
+   ],
+   "cards": [
+    {
+     "genre": "Párty",
+     "when": "Piatok · 22:00",
+     "date": "18.12",
+     "title": "Encore B-Day – 10 rokov",
+     "lineup": "**Andee**, **LuisDeMark**, **Marko Mazag**, **Spirit**, **Triple P**",
+     "venue": "**ENCORE the club**, Prešov",
+     "score": 69
+    },
+    {
+     "genre": "Pop",
+     "when": "Sobota · 20:00",
+     "date": "19.12",
+     "title": "SIMA – predvianočný koncert",
+     "lineup": "**SIMA**, DJ **Toffy**",
+     "venue": "**Arena Event Space**, Humenné",
+     "score": 68
+    }
+   ],
+   "follow": [
+    "POŠLI TO",
+    "KAMOŠOM."
+   ]
+  },
+  {
+   "kraj": "Trenčiansky",
+   "sk": "TN",
+   "hook": [
+    [
+     "SOBOTA V",
+     0
+    ],
+    [
+     "TRENČÍNE:",
+     1
+    ],
+    [
+     "HORKÝŽE SLÍŽE",
+     0
+    ],
+    [
+     "V PIANO CLUBE.",
+     0
+    ]
+   ],
+   "count": 5,
+   "tyzden": [
+    {
+     "day": "SO 19.12",
+     "name": "Korben Dallas",
+     "sub": "Mierové námestie · 19:00",
+     "score": 67
+    },
+    {
+     "day": "SO 19.12",
+     "name": "Horkýže Slíže",
+     "sub": "Piano Club · 20:00",
+     "score": 78
+    },
+    {
+     "day": "SO 19.12",
+     "name": "Christmas DnB Rave: FMS",
+     "sub": "Elements · 21:00",
+     "score": 77
+    },
+    {
+     "day": "NE 20.12",
+     "name": "Nela Pocisková",
+     "sub": "Mierové námestie · 19:00",
+     "score": 62
+    }
+   ],
+   "mimo": [
+    {
+     "day": "SO 19.12",
+     "name": "KALI & Peter Pann",
+     "sub": "Nová Dubnica · Klondajk · 20:00",
+     "score": 71
+    }
+   ],
+   "cards": [
+    {
+     "genre": "Punk rock",
+     "when": "Sobota · 20:00",
+     "date": "19.12",
+     "title": "Horkýže Slíže",
+     "lineup": "**Horkýže Slíže**",
+     "venue": "**Piano Club**, Trenčín",
+     "score": 78
+    },
+    {
+     "genre": "Drum and bass",
+     "when": "Sobota · 21:00",
+     "date": "19.12",
+     "title": "Christmas DnB Rave",
+     "lineup": "**FMS** (UK), **Changing Faces** a ďalší",
+     "venue": "**Elements**, Trenčín",
+     "tickets": "Vstupenky: GoOut · 15–30 €",
+     "score": 77
+    }
+   ],
+   "follow": [
+    "VIDÍME SA",
+    "VONKU."
+   ]
+  }
+ ]
+}
