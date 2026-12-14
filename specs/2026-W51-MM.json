@@ -1,0 +1,126 @@
+{
+ "week": "2026-W51",
+ "dates": "17.–20. 12.",
+ "hook": [
+  [
+   "PREDVIANOČNÝ",
+   0
+  ],
+  [
+   "VÍKEND",
+   0
+  ],
+  [
+   "MIMO MESTA.",
+   1
+  ]
+ ],
+ "cats": [
+  {
+   "slug": "Tradicie",
+   "tag": "TRADÍCIE & GASTRO",
+   "title": "Vianočné<br><span class=\"gt\">trhy a kračún</span>",
+   "rows": [
+    {
+     "day": "ŠT",
+     "date": "17.12",
+     "name": "Bojnický Kračún",
+     "obec": "Bojnice",
+     "sub": "Historické centrum mesta",
+     "kraj": "TN"
+    },
+    {
+     "day": "PI",
+     "date": "18.12",
+     "name": "Vianoce v Banskej Štiavnici",
+     "obec": "Banská Štiavnica",
+     "sub": "Trotuár · 14:00 · jarmok, gastro, koncert",
+     "kraj": "BB"
+    },
+    {
+     "day": "PI",
+     "date": "18.12",
+     "name": "Vianočné trhy a Turzovský Kermaš",
+     "obec": "Turzovka",
+     "sub": "vianočné trhy a kermaš",
+     "kraj": "ZA"
+    }
+   ]
+  },
+  {
+   "slug": "Kulturaky",
+   "tag": "KULTURÁKY",
+   "title": "Vianočná<br><span class=\"gt\">tancovačka</span>",
+   "rows": [
+    {
+     "day": "SO",
+     "date": "19.12",
+     "name": "Mr. President – vianočná oldies párty",
+     "obec": "Hniezdne",
+     "sub": "Nestville Park · 18:00",
+     "kraj": "PO"
+    },
+    {
+     "day": "SO",
+     "date": "19.12",
+     "name": "Vianočná párty s DJ Shaggym",
+     "obec": "Dubnica nad Váhom",
+     "sub": "Nám. Matice slovenskej · 17:00",
+     "kraj": "TN"
+    },
+    {
+     "day": "SO",
+     "date": "19.12",
+     "name": "Kaptza & Katlan – ľudová tancovačka",
+     "obec": "Šamorín",
+     "sub": "Mozi.club · 20:00 · koncert a tancovačka",
+     "kraj": "TT"
+    }
+   ]
+  },
+  {
+   "slug": "Koncerty",
+   "tag": "KONCERTY MIMO MESTA",
+   "title": "Koncert<br><span class=\"gt\">bližšie k tebe</span>",
+   "rows": [
+    {
+     "day": "SO",
+     "date": "19.12",
+     "name": "Peter Lipa & Peter Lipa ml.",
+     "obec": "Trebišov",
+     "sub": "Kaštieľ Andrássyovcov · 18:00",
+     "kraj": "KE"
+    },
+    {
+     "day": "SO",
+     "date": "19.12",
+     "name": "RoLLanďaci3JO – Srdce východu",
+     "obec": "Bardejovské Kúpele",
+     "sub": "Kino Žriedlo · 18:00",
+     "kraj": "PO"
+    },
+    {
+     "day": "SO",
+     "date": "19.12",
+     "name": "Vianočný punk",
+     "obec": "Detva",
+     "sub": "Pivnica pri studni · 19:00 · Vydrapená Bužírka a ďalší",
+     "kraj": "BB"
+    },
+    {
+     "day": "SO",
+     "date": "19.12",
+     "name": "Felvidéki Rockkarácsony",
+     "obec": "Dunajská Streda",
+     "sub": "Soul Hunter Music Club · 19:00 · vstup zdarma",
+     "kraj": "TT"
+    }
+   ]
+  }
+ ],
+ "follow": [
+  "MÁTE AKCIU",
+  "V OBCI?"
+ ],
+ "follow_note": "Pošli nám tip do DM – zaradíme ju do ďalšieho týždňa."
+}
